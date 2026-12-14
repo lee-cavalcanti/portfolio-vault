@@ -79,3 +79,10 @@ portfolio-vault/
 
 **N9 / INDEPENDENT CREATIVE PRACTICE**  
 © 2026 Lee Cavalcanti
+---
+
+## LIVE PREVIEW
+
+Explore the interactive archive:
+
+[OPEN N9 — PRIVATE ARCHIVE](https://lee-cavalcanti.github.io/portfolio-vault/)
