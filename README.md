@@ -1,24 +1,37 @@
-# N9 — Private Archive
+# N9 — PRIVATE ARCHIVE
 
-A small interactive portfolio gallery built with plain HTML, CSS and JavaScript. Ready for GitHub Pages.
+**An interactive archive of selected creative work by Lee Cavalcanti.**
 
-## Setup
+A small experimental portfolio interface built with HTML, CSS and vanilla JavaScript. Designed as a digital archive with a floppy-disk access interaction and a randomized project carousel.
 
-1. Upload `index.html`, `style.css`, `script.js` and the `img` folder to your GitHub repository.
-2. Add your project images inside `img/`.
-3. Open `script.js` and edit the `PROJECTS` array.
-4. Enable GitHub Pages in **Settings → Pages** and select your deployment branch.
+## SYSTEM OVERVIEW
 
-## Add your work
+- **Interface:** HTML5
+- **Styling:** CSS3
+- **Interaction:** Vanilla JavaScript
+- **Deployment:** GitHub Pages
+- **Dependencies:** None
 
-Each item in `PROJECTS` has these fields:
+## INSTALLATION
 
-- `title`: project name
-- `type`: category and year
-- `description`: short description
-- `image`: image path inside the repository
-- `link`: URL to the live project or case study; use `"#"` to hide the link
-- `imageId`: small image identifier
+1. Upload `index.html`, `style.css`, `script.js` and the `img/` directory to the repository root.
+2. Add project images to `img/`.
+3. Edit the `PROJECTS` array in `script.js`.
+4. Enable GitHub Pages under **Settings → Pages**.
+5. Select `main` as the deployment branch and `/ (root)` as the publishing directory.
+
+## PROJECT CONFIGURATION
+
+Each project is defined by the following properties:
+
+| Property | Description |
+|---|---|
+| `title` | Project title |
+| `type` | Category and year |
+| `description` | Short project overview |
+| `image` | Relative image path |
+| `link` | Project URL or `#` |
+| `imageId` | Archive image identifier |
 
 Example:
 
@@ -33,13 +46,36 @@ Example:
 }
 ```
 
-The order is shuffled every time the visitor unlocks the archive. Navigation loops through the randomized selection.
+## INTERACTION
 
-## Notes
+- Draggable floppy-disk access mechanism.
+- Animated archive initialization.
+- Randomized project sequence on each unlock.
+- Horizontal carousel navigation.
+- Keyboard controls and mobile swipe support.
+- Responsive interface.
 
-- No build step, framework, package manager or backend required.
-- The floppy can be dragged into the drive. The **[ INSERT DISK ]** button is an accessible alternative.
-- Keyboard: Enter to unlock, left/right arrows to navigate, Escape to lock.
-- Use optimized JPG, PNG or WebP images. Keep filenames simple and match capitalization exactly.
-- Google Fonts is used for IBM Plex Mono; the page falls back to a system monospace font if it cannot load.
-- This is a visual access interaction, not password protection. Project files and image URLs remain publicly accessible on GitHub Pages.
+## DIRECTORY STRUCTURE
+
+```text
+portfolio-vault/
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── img/
+    ├── project-01.jpg
+    ├── project-02.jpg
+    └── ...
+```
+
+## NOTES
+
+- No frameworks, external JavaScript libraries or build tools.
+- IBM Plex Mono is loaded through Google Fonts, with system monospace fallbacks.
+- The access interaction is an interface experiment, not an authentication system. All repository assets remain publicly accessible.
+
+---
+
+**N9 / INDEPENDENT CREATIVE PRACTICE**  
+© 2026 Lee Cavalcanti
