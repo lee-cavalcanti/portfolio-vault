@@ -1,117 +1,393 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090b">
+  <meta name="color-scheme" content="dark">
   <meta name="description" content="A private selection of visual, digital and creative work by Lee Cavalcanti.">
+
   <title>PRIVATE ARCHIVE — N9</title>
+
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
+
   <div class="scanlines" aria-hidden="true"></div>
+
   <main class="shell">
+
+    <!-- HEADER -->
+
     <header class="topbar">
-      <a class="brand" href="./" aria-label="N9 Archive home">N9<span>_</span></a>
+
+      <a class="brand" href="./" aria-label="N9 Archive home">
+        N9<span>_</span>
+      </a>
+
       <div class="top-meta">
         <span>INDEPENDENT CREATIVE ARCHIVE</span>
         <span id="clock">00:00:00</span>
       </div>
+
     </header>
 
-    <section class="gate screen active" id="gate" aria-labelledby="gate-title">
-      <div class="eyebrow"><span class="status-dot"></span> SECURE CONNECTION / ESTABLISHED</div>
-      <div class="gate-copy">
-        <p class="overline">N9 // RESTRICTED DIRECTORY</p>
-        <h1 id="gate-title">PRIVATE<br><span>ARCHIVE</span></h1>
-        <p class="intro">A selected collection of independent work, visual experiments and collaborations.</p>
+    <!-- ACCESS GATE -->
+
+    <section
+      class="gate screen active"
+      id="gate"
+      aria-labelledby="gate-title"
+    >
+
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        SECURE CONNECTION / ESTABLISHED
       </div>
+
+      <div class="gate-copy">
+
+        <p class="overline">N9 // RESTRICTED DIRECTORY</p>
+
+        <h1 id="gate-title">
+          PRIVATE<br>
+          <span>ARCHIVE</span>
+        </h1>
+
+        <p class="intro">
+          A selected collection of independent work,
+          visual experiments and collaborations.
+        </p>
+
+      </div>
+
+      <!-- FLOPPY DRIVE -->
 
       <div class="drive-panel">
+
         <div class="drive-label">
           <span>FLOPPY DRIVE A:</span>
-          <span id="drive-status" class="drive-status">AWAITING DISK</span>
+          <span id="drive-status" class="drive-status">
+            AWAITING DISK
+          </span>
         </div>
+
         <div class="drive">
-          <div class="drive-slot"><div class="slot-light"></div></div>
+
+          <div class="drive-slot">
+            <div class="slot-light"></div>
+          </div>
+
           <div class="drive-line"></div>
-          <div class="drive-bottom"><span>3.5" / 1.44 MB</span><span>NO DISK DETECTED</span></div>
+
+          <div class="drive-bottom">
+            <span>3.5" / 1.44 MB</span>
+            <span>NO DISK DETECTED</span>
+          </div>
+
         </div>
+
         <div class="disk-zone" id="disk-zone">
-          <div class="disk" id="floppy" role="button" tabindex="0" aria-label="Insert floppy disk to unlock the archive">
+
+          <div
+            class="disk"
+            id="floppy"
+            role="button"
+            tabindex="0"
+            aria-label="Insert floppy disk to unlock the archive"
+          >
+
             <div class="disk-label">
               <span class="disk-mark">N9</span>
-              <span class="disk-name">ARCHIVE<br>ACCESS</span>
-              <span class="disk-small">READ ONLY · 1999</span>
+
+              <span class="disk-name">
+                ARCHIVE<br>
+                ACCESS
+              </span>
+
+              <span class="disk-small">
+                READ ONLY · 1999
+              </span>
             </div>
+
             <div class="disk-shutter"></div>
             <div class="disk-notch"></div>
+
           </div>
+
           <div class="disk-instruction">
-            <span class="instruction-main">INSERT DISK TO CONTINUE</span>
-            <span class="instruction-sub">DRAG THE DISK INTO THE DRIVE</span>
+
+            <span class="instruction-main">
+              INSERT DISK TO CONTINUE
+            </span>
+
+            <span class="instruction-sub">
+              DRAG THE DISK INTO THE DRIVE
+            </span>
+
           </div>
+
         </div>
+
         <div class="gate-actions">
-          <button class="text-button" id="insert-button" type="button">[ INSERT DISK ]</button>
+
+          <button
+            class="text-button"
+            id="insert-button"
+            type="button"
+          >
+            [ INSERT DISK ]
+          </button>
+
           <span class="muted">OR PRESS ENTER</span>
+
         </div>
+
       </div>
-      <p class="gate-foot">UNAUTHORIZED ACCESS IS STRICTLY ENCOURAGED.</p>
+
+      <p class="gate-foot">
+        UNAUTHORIZED ACCESS IS STRICTLY ENCOURAGED.
+      </p>
+
     </section>
 
-    <section class="loading screen" id="loading" aria-live="polite">
+    <!-- LOADING SCREEN -->
+
+    <section
+      class="loading screen"
+      id="loading"
+      aria-live="polite"
+    >
+
       <div class="loading-inner">
-        <div class="loading-mark">N9<span>_</span></div>
-        <p id="loading-message">READING DISK CONTENTS...</p>
-        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
-        <div class="loading-log" id="loading-log">INITIALIZING ARCHIVE INTERFACE</div>
+
+        <div class="loading-mark">
+          N9<span>_</span>
+        </div>
+
+        <p id="loading-message">
+          READING DISK CONTENTS...
+        </p>
+
+        <div class="progress-track">
+          <div
+            class="progress-fill"
+            id="progress-fill"
+          ></div>
+        </div>
+
+        <div
+          class="loading-log"
+          id="loading-log"
+        >
+          INITIALIZING ARCHIVE INTERFACE
+        </div>
+
       </div>
+
     </section>
 
-    <section class="archive screen" id="archive" aria-labelledby="archive-title">
+    <!-- MAIN ARCHIVE -->
+
+    <section
+      class="archive screen"
+      id="archive"
+      aria-labelledby="archive-title"
+    >
+
       <div class="archive-head">
+
         <div>
-          <div class="eyebrow"><span class="status-dot"></span> ACCESS GRANTED / READ ONLY</div>
-          <h2 id="archive-title">SELECTED<br><span>RECORDS</span></h2>
-          <p class="intro">A rotating selection from the archive. Sequence randomized on each visit.</p>
+
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            ACCESS GRANTED / READ ONLY
+          </div>
+
+          <h2 id="archive-title">
+            SELECTED<br>
+            <span>RECORDS</span>
+          </h2>
+
+          <p class="intro">
+            A rotating selection from the archive.
+            Sequence randomized on each visit.
+          </p>
+
         </div>
-        <button class="close-button" id="lock-button" type="button" title="Lock archive">[ LOCK ]</button>
+
+        <button
+          class="close-button"
+          id="lock-button"
+          type="button"
+          title="Lock archive"
+        >
+          [ LOCK ]
+        </button>
+
       </div>
+
+      <!-- PROJECT GALLERY -->
 
       <div class="gallery-frame">
+
         <div class="gallery-topline">
+
           <span>DIRECTORY: /LEE/SELECTED_WORKS</span>
-          <span id="record-count">RECORD 01 / 06</span>
+
+          <span id="record-count">
+            RECORD 01 / 05
+          </span>
+
         </div>
+
         <article class="record">
-          <div class="record-image-wrap">
-            <img id="record-image" src="img/project-01.jpg" alt="Selected portfolio project">
-            <div class="image-overlay">N9 / VISUAL ARCHIVE</div>
-            <div class="image-index" id="image-index">IMG_0001</div>
+
+          <!-- LIVE WEBSITE PREVIEW -->
+
+          <div class="record-image-wrap live-preview-wrap">
+
+            <iframe
+              id="record-preview"
+              src="about:blank"
+              title="Selected project live website preview"
+              loading="lazy"
+              sandbox="allow-scripts allow-same-origin"
+              referrerpolicy="strict-origin-when-cross-origin"
+              tabindex="-1"
+              aria-label="Live preview of the selected website"
+            ></iframe>
+
+            <div class="preview-chrome" aria-hidden="true">
+              <span class="preview-dot"></span>
+              <span class="preview-dot"></span>
+              <span class="preview-dot"></span>
+              <span class="preview-chrome-label">
+                N9 / LIVE WEBSITE PREVIEW
+              </span>
+            </div>
+
+            <div class="image-overlay">
+              N9 / DIGITAL ARCHIVE
+            </div>
+
+            <div
+              class="image-index"
+              id="image-index"
+            >
+              WEB_0001
+            </div>
+
+            <a
+              id="preview-open"
+              class="preview-open"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open selected website in a new tab"
+            >
+              OPEN WEBSITE ↗
+            </a>
+
           </div>
+
+          <!-- PROJECT INFORMATION -->
+
           <div class="record-info">
-            <div class="record-type" id="record-type">GRAPHIC DESIGN / 2026</div>
-            <h3 id="record-title">PROJECT TITLE</h3>
-            <p id="record-description">A short description of the selected work.</p>
-            <a id="record-link" class="record-link" href="#" target="_blank" rel="noopener">OPEN RECORD <span>↗</span></a>
+
+            <div
+              class="record-type"
+              id="record-type"
+            >
+              WEB DESIGN / 2026
+            </div>
+
+            <h3 id="record-title">
+              PROJECT TITLE
+            </h3>
+
+            <p id="record-description">
+              A short description of the selected work.
+            </p>
+
+            <a
+              id="record-link"
+              class="record-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              OPEN RECORD <span>↗</span>
+            </a>
+
           </div>
+
         </article>
+
+        <!-- GALLERY CONTROLS -->
+
         <div class="gallery-controls">
-          <button id="previous-button" class="arrow-button" type="button" aria-label="Previous project">←</button>
-          <div class="gallery-progress" id="gallery-progress" aria-label="Gallery position"></div>
-          <button id="next-button" class="arrow-button" type="button" aria-label="Next project">→</button>
+
+          <button
+            id="previous-button"
+            class="arrow-button"
+            type="button"
+            aria-label="Previous project"
+          >
+            ←
+          </button>
+
+          <div
+            class="gallery-progress"
+            id="gallery-progress"
+            aria-label="Gallery position"
+          ></div>
+
+          <button
+            id="next-button"
+            class="arrow-button"
+            type="button"
+            aria-label="Next project"
+          >
+            →
+          </button>
+
         </div>
-        <div class="gallery-hint">USE ARROWS / KEYBOARD / SWIPE TO NAVIGATE</div>
+
+        <div class="gallery-hint">
+          USE ARROWS / KEYBOARD / SWIPE TO NAVIGATE
+        </div>
+
       </div>
 
+      <!-- FOOTER -->
+
       <footer class="archive-footer">
-        <span>LEE CAVALCANTI // INDEPENDENT PRACTICE</span>
-        <span>END OF TRANSMISSION <span class="blink">_</span></span>
+
+        <span>
+          LEE CAVALCANTI // INDEPENDENT PRACTICE
+        </span>
+
+        <span>
+          END OF TRANSMISSION
+          <span class="blink">_</span>
+        </span>
+
       </footer>
+
     </section>
+
   </main>
-  <noscript><p class="noscript">This archive requires JavaScript. Please enable it in your browser.</p></noscript>
+
+  <noscript>
+    <p class="noscript">
+      This archive requires JavaScript.
+      Please enable it in your browser.
+    </p>
+  </noscript>
+
 </body>
 </html>
